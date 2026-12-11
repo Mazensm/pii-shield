@@ -1,0 +1,6 @@
+- id: piishield
+  name: pii-shield (block personal data and secrets)
+  description: Fails the commit if staged files contain personal data or secrets.
+  entry: piishield scan
+  language: python
+  types: [text]
