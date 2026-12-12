@@ -19,8 +19,8 @@ prompt = redact(
 prompt.text
 # 'Write a refund email to <EMAIL_1> for card <CREDIT_CARD_1>'   <- safe to send to any LLM
 
-answer = call_your_llm(prompt.text)       # "To: <EMAIL_1> ... refunded to card <CREDIT_CARD_1>"
-prompt.vault.restore(answer)              # real values put back, locally
+answer = call_your_llm(prompt.text)  # "To: <EMAIL_1> ... refunded to card <CREDIT_CARD_1>"
+prompt.vault.restore(answer)  # real values put back, locally
 ```
 
 ## What it detects
